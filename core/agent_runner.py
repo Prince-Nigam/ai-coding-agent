@@ -1,14 +1,3 @@
-"""
-AgentRunner - Core agentic loop.
-
-Workflow:
-  1. Prepare repo (clone or use local)
-  2. Explore phase   → agent calls tools to understand the codebase
-  3. Plan phase      → agent produces a written execution plan
-  4. Implement phase → agent calls write_file tools to make changes
-  5. Summarise phase → agent produces a final summary of all changes
-"""
-
 import json
 import time
 from pathlib import Path
